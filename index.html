@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>나의 뷰티 포트폴리오</title>
+<style>
+:root{--rose:#a85f76;--pink:#f8e9ee;--ink:#392d34;--muted:#756771;--line:#eadce2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffaf8;color:var(--ink);font-family:"Noto Sans KR",Arial,sans-serif;line-height:1.75}
+a{color:inherit;text-decoration:none}.nav{position:sticky;top:0;background:#fffaf8ee;border-bottom:1px solid var(--line);padding:14px max(5%,calc((100% - 1050px)/2));display:flex;justify-content:space-between;gap:18px;z-index:2}.brand{font-weight:900;color:var(--rose)}.links{display:flex;gap:18px;font-size:14px;color:var(--muted)}
+.hero{background:linear-gradient(120deg,#f6e2e8,#fff5ef);padding:85px 6%}.hero-in{max-width:1050px;margin:auto;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:35px}.tag{font-size:12px;letter-spacing:.16em;color:var(--rose);font-weight:800}h1{font-size:clamp(38px,6vw,64px);line-height:1.2;margin:12px 0}h1 span{color:var(--rose)}.hero p{color:#675861;font-size:17px;max-width:580px}.beauty-art{width:min(100%,320px);margin:auto;filter:drop-shadow(12px 16px 10px #a85f7620)}.beauty-art svg{display:block;width:100%;height:auto}
+.btn{display:inline-block;margin-top:16px;background:var(--rose);color:white;padding:10px 20px;border-radius:30px;font-weight:700}
+section{max-width:1050px;margin:auto;padding:70px 22px}h2{font-size:clamp(27px,4vw,36px);margin:6px 0 25px;line-height:1.3}.grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px}.card{background:white;border:1px solid var(--line);border-radius:19px;padding:25px}.profile{background:var(--pink)}.icon{font-size:35px}.card h3{margin:5px 0 10px}.card p{color:var(--muted);margin:7px 0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.soft{background:#fbf0f3}.softin{max-width:1050px;margin:auto;padding:65px 22px}.quote{background:white;border-left:4px solid var(--rose);padding:22px;border-radius:0 14px 14px 0;font-weight:700}.steps{background:linear-gradient(135deg,#fff,#fbf0f3)}.num{color:var(--rose);font-size:12px;font-weight:900;letter-spacing:.12em}.note{font-size:13px;color:#8b7c84}.promise{background:#493640;color:white;text-align:center;border-radius:22px;padding:48px 25px}.promise p{color:#f1dfe5;max-width:700px;margin:auto}footer{text-align:center;padding:25px;color:#8b7c84;font-size:13px}
+@media(max-width:700px){.hero-in,.grid{grid-template-columns:1fr;text-align:center}.beauty-art{width:220px}.cards{grid-template-columns:1fr}.links{gap:9px;font-size:12px}.nav{flex-direction:column}.hero{padding:58px 6%}section{padding:55px 20px}.hero p{margin:auto}}
+</style></head><body>
+<header class="nav"><a class="brand" href="#home">MY BEAUTY STORY</a><div class="links"><a href="#about">소개</a><a href="#interest">관심 분야</a><a href="#beauty-gallery">뷰티 분야</a><a href="#strength">강점</a><a href="#dream">목표</a></div></header>
+<main>
+<div class="hero" id="home"><div class="hero-in"><div><div class="tag">MY BEAUTY PORTFOLIO</div><h1>아름다움을 배우며<br><span>꿈을 키우는 사람</span></h1><p>작은 배움도 소중히 여기며, 뷰티 분야의 전문가라는 꿈을 향해 한 걸음씩 성장하고 있습니다.</p><a class="btn" href="#about">저를 소개합니다 ↓</a></div><div class="beauty-art" role="img" aria-label="립스틱, 화장 브러시, 파우더와 거울 일러스트">
+<svg viewBox="0 0 340 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4d5df"/><stop offset="1" stop-color="#fff0e8"/></linearGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c65e78"/><stop offset="1" stop-color="#8f405b"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7dfaa"/><stop offset="1" stop-color="#c69b5d"/></linearGradient>
+  </defs>
+  <circle cx="170" cy="170" r="157" fill="url(#bg)"/>
+  <circle cx="170" cy="170" r="137" fill="#fffaf8" opacity=".55"/>
+  <!-- compact mirror -->
+  <g transform="translate(188 68) rotate(13)">
+    <circle cx="62" cy="67" r="55" fill="url(#gold)"/>
+    <circle cx="62" cy="67" r="45" fill="#fff9f4" stroke="#b88a56" stroke-width="3"/>
+    <circle cx="62" cy="67" r="37" fill="#f4dfe4"/>
+    <path d="M42 72 Q62 48 82 72" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M49 86 Q62 95 75 86" fill="none" stroke="#d49aaa" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- lipstick -->
+  <g transform="translate(55 125) rotate(-13)">
+    <rect x="17" y="86" width="45" height="94" rx="8" fill="#9d5268"/>
+    <rect x="12" y="78" width="55" height="17" rx="5" fill="url(#gold)"/>
+    <path d="M22 78 L22 39 Q22 18 43 8 L57 39 L57 78Z" fill="url(#lip)"/>
+    <path d="M43 9 Q49 27 57 39" fill="none" stroke="#e99aaa" stroke-width="3"/>
+    <rect x="24" y="111" width="31" height="4" rx="2" fill="#e6b5c1" opacity=".8"/>
+  </g>
+  <!-- makeup brush -->
+  <g transform="translate(235 176) rotate(25)">
+    <rect x="0" y="42" width="15" height="105" rx="7" fill="#c18b68"/>
+    <rect x="-2" y="35" width="19" height="16" rx="4" fill="url(#gold)"/>
+    <path d="M-3 37 Q-9 6 7 -12 Q24 8 17 37Z" fill="#8b6878"/>
+    <path d="M2 29 Q5 7 8 -5" fill="none" stroke="#d7bdc8" stroke-width="2"/>
+  </g>
+  <!-- powder palette -->
+  <g transform="translate(113 222) rotate(-8)">
+    <rect x="0" y="0" width="105" height="62" rx="14" fill="#d9a9b5" stroke="#fff" stroke-width="4"/>
+    <rect x="9" y="9" width="87" height="44" rx="9" fill="#f9e8e7"/>
+    <circle cx="30" cy="31" r="13" fill="#d99aaa"/>
+    <circle cx="55" cy="31" r="13" fill="#b97988"/>
+    <circle cx="80" cy="31" r="13" fill="#e8c2a9"/>
+  </g>
+  <path d="M75 73 l5 -12 5 12 12 5 -12 5 -5 12 -5 -12 -12 -5Z" fill="#fff" opacity=".9"/>
+  <path d="M260 264 l4 -9 4 9 9 4 -9 4 -4 9 -4 -9 -9 -4Z" fill="#fff" opacity=".9"/>
+  <circle cx="91" cy="245" r="5" fill="#c98296"/><circle cx="270" cy="111" r="4" fill="#c98296"/>
+</svg></div></div></div>
+<section id="about"><div class="tag">01 / ABOUT ME</div><h2>안녕하세요, 저를 소개합니다.</h2><div class="grid"><div class="card profile"><div class="icon">♡</div><h3>[김주연]</h3><p><b>학교</b>　[목포여자상업고둥학교]</p><p><b>학년</b>　특성화고등학교 2학년</p><p><b>관심 분야</b>　뷰티·미용</p><p><b>진로 목표</b>　뷰티미용과 대학 진학</p></div><div class="card"><h3>저는 이런 사람입니다.</h3><p>저는 새로운 것을 배우고 직접 도전하는 과정에서 보람을 느낍니다. 특히 사람마다 가진 개성과 아름다움을 표현하는 뷰티 분야에 관심이 많습니다.</p><p>아직 배워야 할 점이 많지만, 꾸준히 연습하고 경험을 쌓으며 저만의 장점을 찾아가고 있습니다. 대학에서 전문적인 지식과 기술을 배우고 싶습니다.</p></div></div></section>
+<div class="soft" id="interest"><div class="softin"><div class="tag">02 / MY INTEREST</div><h2>뷰티에 관심을 갖게 된 이유</h2><div class="grid"><div class="card"><h3>아름다움은 자신감을 표현하는 방법</h3><p>메이크업과 헤어, 피부 관리 등 다양한 분야를 알아가며 사람의 개성과 분위기를 표현할 수 있다는 점에 매력을 느꼈습니다. 여러 분야를 경험하며 저에게 잘 맞는 전문 분야를 찾고 싶습니다.</p></div><div class="quote">“겉모습을 꾸미는 것을 넘어, 나만의 아름다움과 자신감을 찾아 주는 사람이 되고 싶습니다.”</div></div></div></div>
+
+<section id="beauty-gallery">
+  <div class="tag">BEAUTY MOODBOARD</div>
+  <h2>내가 좋아하는 뷰티 분야</h2>
+  <div class="cards">
+    <article class="card" style="text-align:center;background:#fff5f6">
+      <div style="font-size:58px;line-height:1.4">💄</div>
+      <h3>메이크업</h3>
+      <p>색조와 분위기를 조화롭게 표현하는 메이크업을 배우고 싶습니다.</p>
+    </article>
+    <article class="card" style="text-align:center;background:#fff8f1">
+      <div style="font-size:58px;line-height:1.4">🧴</div>
+      <h3>피부·스킨케어</h3>
+      <p>건강한 피부를 위한 관리 방법과 기초 지식을 익히고 싶습니다.</p>
+    </article>
+    <article class="card" style="text-align:center;background:#f8f3f7">
+      <div style="font-size:58px;line-height:1.4">💅</div>
+      <h3>네일아트</h3>
+      <p>작은 손톱 위에 색과 디자인으로 개성을 표현하는 기술에 관심이 있습니다.</p>
+    </article>
+  </div>
+</section>
+\n<section id="strength"><div class="tag">03 / MY STRENGTHS</div><h2>저의 강점과 성장 가능성</h2><div class="cards"><div class="card"><div class="icon">💄</div><h3>성실함</h3><p>맡은 일은 책임감을 가지고 끝까지 해내려고 노력합니다.</p></div><div class="card"><div class="icon">💅</div><h3>창의적인 관심</h3><p>새로운 스타일과 색 조합을 살펴보며 다양한 표현 방법을 배우고 싶습니다.</p></div><div class="card"><div class="icon">🪞</div><h3>배우려는 자세</h3><p>부족한 점을 인정하고 반복해서 연습하며 조금씩 발전하겠습니다.</p></div></div><p class="note">※ 강점은 본인에게 맞게 수정하고 실제 경험이나 사례를 덧붙이면 더 설득력 있는 소개가 됩니다.</p></section>
+<section id="dream"><div class="tag">04 / MY DREAM</div><h2>나의 꿈과 앞으로의 목표</h2><div class="cards"><div class="card steps"><div class="num">STEP 01</div><h3>지금, 고등학교에서</h3><p>학교생활에 성실히 참여하고 뷰티 관련 기초 지식과 실습 경험을 차근차근 쌓겠습니다.</p></div><div class="card steps"><div class="num">STEP 02</div><h3>대학에 진학해서</h3><p>뷰티미용과에서 전문적인 이론과 실기 능력을 배우고 다양한 경험에 도전하겠습니다.</p></div><div class="card steps"><div class="num">STEP 03</div><h3>미래의 나</h3><p>고객의 개성과 아름다움을 존중하며 신뢰받는 뷰티 전문가로 성장하고 싶습니다.</p></div></div></section>
+<section><div class="promise"><div class="tag" style="color:#e8b9c6">MY PROMISE</div><h2>꾸준히 배우고, 자신 있게 도전하겠습니다.</h2><p>저의 가능성을 믿고 매일 조금씩 성장하겠습니다. 배움에 대한 열정과 성실한 태도로 뷰티 분야에서 저만의 길을 만들어 가겠습니다. 감사합니다.</p></div></section>
+</main><footer>© 2026 My Beauty Story · 나의 꿈을 기록하는 포트폴리오</footer></body></html>
